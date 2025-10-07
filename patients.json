@@ -1,0 +1,103 @@
+{
+  "P001": {
+    "name": "Harsh",
+    "city": "gzb",
+    "age": "21",
+    "gender": "male",
+    "height": 174,
+    "weight": 100.0,
+    "bmi": 36,
+    "verdict": "obese"
+  },
+  "P002": {
+    "name": "Ananya",
+    "city": "delhi",
+    "age": "23",
+    "gender": "female",
+    "height": 162,
+    "weight": 54.0,
+    "bmi": 20.6,
+    "verdict": "normal"
+  },
+  "P003": {
+    "name": "Rohit",
+    "city": "noida",
+    "age": "28",
+    "gender": "male",
+    "height": 180,
+    "weight": 85.0,
+    "bmi": 26.2,
+    "verdict": "overweight"
+  },
+  "P004": {
+    "name": "Sneha",
+    "city": "mumbai",
+    "age": "30",
+    "gender": "female",
+    "height": 155,
+    "weight": 68.0,
+    "bmi": 28.3,
+    "verdict": "overweight"
+  },
+  "P005": {
+    "name": "Karan",
+    "city": "pune",
+    "age": "25",
+    "gender": "male",
+    "height": 170,
+    "weight": 58.0,
+    "bmi": 20.1,
+    "verdict": "normal"
+  },
+  "P006": {
+    "name": "Meera",
+    "city": "lucknow",
+    "age": "35",
+    "gender": "female",
+    "height": 160,
+    "weight": 92.0,
+    "bmi": 35.9,
+    "verdict": "obese"
+  },
+  "P007": {
+    "name": "Aditya",
+    "city": "bangalore",
+    "age": "27",
+    "gender": "male",
+    "height": 178,
+    "weight": 72.0,
+    "bmi": 22.7,
+    "verdict": "normal"
+  },
+  "P008": {
+    "name": "Neha",
+    "city": "gzb",
+    "age": "24",
+    "gender": "female",
+    "height": 165,
+    "weight": 76.0,
+    "bmi": 27.9,
+    "verdict": "overweight"
+  },
+  "P009": {
+    "name": "Arjun",
+    "city": "delhi",
+    "age": "40",
+    "gender": "male",
+    "height": 172,
+    "weight": 104.0,
+    "bmi": 35.1,
+    "verdict": "obese"
+  },
+  "P010": {
+    "name": "Priya",
+    "city": "chennai",
+    "age": "22",
+    "gender": "female",
+    "height": 158,
+    "weight": 49.0,
+    "bmi": 19.6,
+    "verdict": "normal"
+  }
+}
+
