@@ -26,7 +26,6 @@ class Patient(BaseModel):
     @classmethod 
     def transform_name(cls,value):
         return value.upper() 
-patient_info={'name':'keshav','age':30,'weight':75.2,'email':"kkhippal@icici.com",'allergies':['pollen','dust'],'contact_details':{'phone':'9891629112'}}
 
 
 patient1=Patient(**patient_info) #validation, type-corsion
